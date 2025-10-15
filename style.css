@@ -1,0 +1,17 @@
+*{
+padding: 0;
+margin: 0;
+}
+
+body{
+    height: 100vh;
+    background: linear-gradient(135deg, #74b9ff, #0984e3);
+}
+
+.freezing { background: linear-gradient(135deg, #2c3e50, #3498db); }
+.cold { background: linear-gradient(135deg, #34495e, #74b9ff); }
+.moderate { background: linear-gradient(135deg, #00b894, #55efc4); }
+.warm { background: linear-gradient(135deg, #f39c12, #fdcb6e); }
+.hot { background: linear-gradient(135deg, #e17055, #fd79a8); }
+.very-hot { background: linear-gradient(135deg, #c0392b, #e84393); }
+.rainy { background: linear-gradient(135deg, #2980b9, #2d3436); }
